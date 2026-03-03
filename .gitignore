@@ -1,0 +1,24 @@
+# Virtual env
+venv/
+.venv/
+
+# Python
+__pycache__/
+*.pyc
+
+# Logs
+*.log
+conn.log
+
+# PCAP
+*.pcap
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+
+# Other
+instrukcja-komendy
