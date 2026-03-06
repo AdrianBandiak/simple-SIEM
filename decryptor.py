@@ -14,6 +14,7 @@ FIELD_MAP = {
     "orig_ip_bytes": "bytes_from_src",
     "resp_ip_bytes": "bytes_from_dst",
     "ip_proto": "ip_protocol_number"
+    
 }
 
 def normalize_event(event):
